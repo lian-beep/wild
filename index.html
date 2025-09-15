@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kenyan Wildlife Gallery</title>
+  <style>
+    /* Reset */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Comic Sans MS', cursive, sans-serif;
+      background-color: #537cec;
+      color: #7a7575;
+      line-height: 1.6;
+    }
+
+    /* Header */
+    header {
+      background: linear-gradient(90deg, #0b1f92, #fad0c4);
+      color: #fff;
+      text-align: center;
+      padding: 1rem 2rem;
+      border-bottom: 4px solid #6fff7b;
+    }
+
+    header h1 {
+      font-size: 2.2rem;
+      margin-bottom: 0.5rem;
+      font-weight: bold;
+    }
+
+    nav {
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+      flex-wrap: wrap;
+    }
+
+    nav li {
+      list-style: none;
+    }
+
+    nav a {
+      text-decoration: none;
+      color: #fff;
+      background: #ff6f91;
+      padding: 0.5rem 1rem;
+      border-radius: 20px;
+      transition: all 0.3s ease;
+      font-weight: bold;
+    }
+
+    nav a:hover {
+      background: #1409b4;
+      transform: scale(1.1);
+    }
+
+    /* Gallery */
+    main {
+      padding: 2rem 1rem;
+    }
+
+    h2 {
+      text-align: center;
+      margin-bottom: 1.5rem;
+      font-size: 1.8rem;
+      color: #54e774;
+    }
+
+    .gallery-grid {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 20px;
+      justify-content: center;
+    }
+
+    figure {
+      background: #fff;
+      border-radius: 20px;
+      box-shadow: 0 4px 10px rgba(230, 154, 13, 0.2);
+      overflow: hidden;
+      max-width: 250px;
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+      text-align: center;
+    }
+
+    figure:hover {
+      transform: scale(1.05);
+      box-shadow: 0 6px 14px rgba(103, 230, 77, 0.4);
+    }
+
+    figure img {
+      width: 100%;
+      height: 200px;
+      object-fit: cover;
+      border-bottom: 4px solid #3d3b3c;
+    }
+
+    figcaption {
+      font-weight: bold;
+      margin: 0.5rem 0;
+      color: #7607dd;
+      font-size: 1.1rem;
+    }
+
+    .fact {
+      font-size: 0.9rem;
+      padding: 0 0.8rem 1rem;
+      color: #c22c07;
+    }
+
+    /* Footer */
+    footer {
+      background: #7144ec;
+      color: #fff;
+      text-align: center;
+      padding: 1rem;
+      margin-top: 2rem;
+      border-top: 4px solid #34cf15;
+    }
+
+    footer p {
+      font-size: 0.9rem;
+    }
+
+    /* Responsive */
+    @media (max-width: 768px) {
+      nav {
+        flex-direction: column;
+        gap: 10px;
+      }
+
+      .gallery-grid {
+        flex-direction: column;
+        align-items: center;
+      }
+    }
+  </style>
+</head>
+<body>
+  <!-- Navigation -->
+  <header>
+    <h1>Kenyan Wildlife Gallery</h1>
+    <nav>
+        <li><a href="#big5">Big 5</a></li>
+        <li><a href="#birds">Birds</a></li>
+        <li><a href="#marine">Marine Life</a></li>
+    </nav>
+  </header>
+
+  <!-- Gallery Section -->
+  <main>
+    <section id="big5" class="gallery">
+      <h2>The Big 5</h2>
+      <div class="gallery-grid">
+        <figure>
+          <img src="lion.webp" alt="Lion">
+          <figcaption>Lion</figcaption>
+          <p class="fact">Lions live in groups called prides, unlike other big cats.</p>
+        </figure>
+        <figure>
+          <img src="elephant.webp" alt="Elephant">
+          <figcaption>Elephant</figcaption>
+          <p class="fact"> Elephants are the largest land animals on Earth.</p>
+        </figure>
+        <figure>
+          <img src="leo.webp" alt="Leopard">
+          <figcaption>Leopard</figcaption>
+          <p class="fact"> Leopards are strong swimmers and excellent climbers.</p>
+        </figure>
+        <figure>
+          <img src="buffalo.jpeg" alt="Buffalo">
+          <figcaption>Cape Buffalo</figcaption>
+          <p class="fact">Cape buffalo are considered one of the most dangerous animals in Africa.</p>
+        </figure>
+        <figure>
+          <img src="rhino.jpeg" alt="Rhinoceros">
+          <figcaption>Rhinoceros</figcaption>
+          <p class="fact"> Rhinos can weigh up to 2,500 kg but can run up to 50 km/h.</p>
+        </figure>
+      </div>
+    </section>
+
+    <section id="birds" class="gallery">
+      <h2>Birds of Kenya</h2>
+      <div class="gallery-grid">
+        <figure>
+          <img src="flammingo.webp" alt="Flamingo">
+          <figcaption>Flamingo</figcaption>
+          <p class="fact">Their pink color comes from the algae and shrimp they eat and they are very beautiful.</p>
+        </figure>
+        <figure>
+          <img src="eagle.webp" alt="Eagle">
+          <figcaption>Martial Eagle</figcaption>
+          <p class="fact"> Martial eagles have wingspans of up to 2.6 meters.</p>
+        </figure>
+      </div>
+    </section>
+
+    <section id="marine" class="gallery">
+      <h2>Marine Life</h2>
+      <div class="gallery-grid">
+        <figure>
+          <img src="turtle.webp" alt="Sea Turtle">
+          <figcaption>Sea Turtle</figcaption>
+          <p class="fact">Sea turtles can live up to 80 years or more.</p>
+        </figure>
+        <figure>
+          <img src="dolphin.webp" alt="Dolphin">
+          <figcaption>Dolphin</figcaption>
+          <p class="fact">Dolphins communicate using clicks and whistles.</p>
+        </figure>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; All rights reserved.</p>
+  </footer>
+</body>
+</html>
